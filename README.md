@@ -1,4 +1,4 @@
-Repository for PerComm BRAIN workshop
+Repository for '26 PerComm BRAIN workshop
 
 # Setup
 Install Java
